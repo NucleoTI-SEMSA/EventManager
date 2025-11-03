@@ -1,0 +1,12 @@
+Passo a Passo para Utilização do Sistema de Gerenciamento de Eventos criado pelo Núcleo Tecnológico da SEMSA Maués
+
+1º Passo: Criar um arquivo de Apresentação no Google Drive para Gerar o Certificado:
+	- Configurar tamanho: largura: 44.55cm altura: 31,50cm (44.55cm x 31.50);
+	- Copiar e colar no seu arquivo Apresentação o slide contido no Link de Template do Certificado: https://docs.google.com/presentation/d/1kRo7IlHBZPWxgA3Yvuj7L2LOwJHMLh4WGlZQDcmG4L0/edit?usp=drive_link;
+	- Enviar o plano de fundo referente ao certificado desejado nas mesma dimensões do slide;
+	- Duplicar o slide de certificado (É FUNDAMENTAL QUE TENHA DOIS SLIDES CONTENDO AS MESMAS INFORMAÇÕES).
+
+2º Passo: Salvar ID referente ao documento Apresentação contendo o Certificado criado no passo anterior:
+3º Passo: Salvar ID referente ao documento Planilha contendo a relação de nomes do participantes do evento;
+
+OBS: O documento de planilha referente aos nomes dos participantes do evento, é gerado a partir do site de convite, esse site deve ser enviado aos participantes antes da geração do evento, para que os certificados sejam gerados somente após a inscrição de todos os participantes.

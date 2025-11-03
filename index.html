@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerar Evento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style/style.css" />
+  <link rel="stylesheet" href="style/mobile.css"/>
+
+</head>
+
+<body>
+ 
+  <div class="form-wrapper">
+
+    <div class="form-box">
+
+      <div class="container">
+
+        <img src="assets/logo.png" alt="logo" class="imagem-logo">
+        
+        <h1>Evento</h1>
+
+        <h3>Planeje, crie e gerencie experiências memoráveis com facilidade.</h3>
+        
+        <form id="formulario">
+          <label>Nome do evento:</label>
+          <input type="text" name="evento" required />
+
+          <label>Data:</label>
+          <input type="text" name="data" required />
+
+          <label>Cidade:</label>
+          <input type="text" name="cidade" required />
+
+          <label>Carga horária do Evento:</label>
+          <input type="number" name="horas" required />
+
+          <label>ID do slide referente ao certificado:</label>
+          <input type="text" name="id_slide" required />
+
+          <label>ID da panilha referente aos nomes dos participantes:</label>
+          <input type="text" name="id_nomes" required />
+
+          <button type="submit">Confirmar</button>
+        </form>
+
+        <div class="success-message" id="mensagem"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script/script.js"></script>
+
+</body>
+
+<!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="div-prefeitura">
+          <img class="prefeitura" src="assets/Logos/prefeitura.png" alt="prefeitura">
+        </div>
+
+        <div class="div-semsa">
+          <img class="semsa" src="assets/Logos/semsa.png" alt="semsa">
+        </div>
+
+        <div class="div-nucleoti">
+          <img class="nucleoti" src="assets/Logos/nucleo.png" alt="nucleoti">
+        </div>
+    </footer>
+</html>
